@@ -1,0 +1,13 @@
+VRF 0 BGP router identifier 1.1.1.1, local AS number 65412
+BGP table version is 2
+6 BGP AS-PATH entries
+2 BGP community entries
+
+Neighbor   V         AS MsgRcvd MsgSent   TblVer  InQ OutQ Up/Down  State/PfxRcd
+2.2.2.2    4      65412     100     148        2    0    0 00:42:22        3
+3.3.3.3    4      65412      99      99        2    0    0 00:42:05        6
+6.6.6.6    4         20       0       0        0    0    0    never Idle (Admin)
+10.100.1.1 4         20     100     107        2    0    0 00:43:43        2
+10.100.1.5 4         20      53      57        2    0    0 00:43:42        0
+
+Total number of neighbors 5

@@ -1,10 +1,10 @@
 Value BGP_NEIGH (\d+?\.\d+?\.\d+?\.\d+?)
 Value NEIGH_AS (\d+)
 Value UP_DOWN (\S+)
-Value STATE_PFXRCD (\w+)
+Value STATE_PFXRCD (\w+(?:\s+\(Admin\))?)
 
 Start
-  ^BGP\s+router\s+identifier\s+\d+?\.\d+?\.\d+?\.\d+?,\s+local\s+AS\s+number\s+\d+\s*$$
+  ^(?:VRF\s+\d+\s+)?BGP\s+router\s+identifier\s+\d+?\.\d+?\.\d+?\.\d+?,\s+local\s+AS\s+number\s+\d+\s*$$
   ^BGP\s+table\s+version\s+is\s+\d+?$$
   ^\d+\s+BGP\s+AS-PATH\s+entries\s*$$
   ^\d+\s+BGP\s+community\s+entries\s*$$
